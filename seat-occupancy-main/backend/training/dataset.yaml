@@ -1,0 +1,10 @@
+
+path: ../training_data
+
+# Paths to training and validation images (relative to 'path')
+train: train/images
+val: valid/images
+
+# Class names (0-indexed)
+names:
+  0: chair

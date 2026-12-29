@@ -1,0 +1,11 @@
+train: train/images
+val: valid/images
+test: test/images
+
+names: 
+  0: Conference Table
+  1: Floor Lamp
+  2: Hanging picture frames
+  3: Office Chair
+  4: Plants
+  5: Rugs
